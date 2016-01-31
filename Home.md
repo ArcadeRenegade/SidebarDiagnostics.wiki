@@ -12,4 +12,4 @@
     7. If you receive an error, run this instead: `C:\windows\syswow64\lodctr /r`
 
 * Q: Why isn't the sidebar in the correct spot?
-* A: If you are changing you DPI settings, please [view this page.](http://arcaderenegade.github.io/SidebarDiagnostics/)
+* A: If you are changing you DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
