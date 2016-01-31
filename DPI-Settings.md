@@ -1,5 +1,3 @@
-# DPI Settings
-
 ### DON'T DO THIS
 
 The older method of changing DPI in Windows is **NOT SUPPORTED**.
