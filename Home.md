@@ -2,8 +2,8 @@
 
 ###FAQ:
 
-Q: I am getting a message that my performance counter cache is corrupted. How can I fix this?
-A: To fix this, you need to run a CMD command as administrator:
+* Q: I am getting a message that my performance counter cache is corrupted. How can I fix this?
+* A: To fix this, you need to run a CMD command as administrator:
     1. Open Start Menu
     2. Search for "Command Prompt"
     3. Right click on "Command Prompt"
@@ -11,5 +11,5 @@ A: To fix this, you need to run a CMD command as administrator:
     5. Type in this command and press enter: `C:\windows\system32\lodctr /r`
     7. If you receive an error, run this instead: `C:\windows\syswow64\lodctr /r`
 
-Q: Why isn't the sidebar in the correct spot?
-A: If you are changing you DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
+* Q: Why isn't the sidebar in the correct spot?
+* A: If you are changing you DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
