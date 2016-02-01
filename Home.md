@@ -2,7 +2,7 @@
 
 ###FAQ:
 
-* Q: I am getting a message that my performance counter cache is corrupted. How can I fix this?
+* Q: I am getting a message that my Performance Counter cache is corrupted. How can I fix this?
 * A: To fix this, you need to run a CMD command as administrator:
     1. Open Start Menu
     2. Search for "Command Prompt"
