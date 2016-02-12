@@ -15,4 +15,4 @@ Q: I am getting a message that my Performance Counter cache is corrupted. How ca
 Q: Why isn't the sidebar in the correct spot?
 
 * If you are changing you DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
-* If you are using a 4K or high PPI monitor, enable the "4K Monitor Support" option in the settings.
+* If you are using a 4K or high DPI monitor, enable the "High DPI Support" option in the settings.
