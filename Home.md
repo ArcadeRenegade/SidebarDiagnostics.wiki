@@ -16,3 +16,8 @@ Q: Why isn't the sidebar in the correct spot?
 
 * If you are changing you DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
 * If you are using a 4K or high DPI monitor, enable the "High DPI Support" option in the settings.
+
+Q: How do I pin it to the taskbar?
+
+* Right click the app's Start Menu or Desktop shortcut and click "Pin to taskbar"
+* If you do it any other way, it will be pointing to the wrong version after an update occurs.
