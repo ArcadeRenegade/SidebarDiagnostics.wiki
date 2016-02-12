@@ -1,4 +1,4 @@
-##SidebarDiagnostics Wiki
+##Sidebar Diagnostics Wiki
 
 ###FAQ:
 
