@@ -14,7 +14,7 @@ Q: I am getting a message that my Performance Counter cache is corrupted. How ca
 
 Q: Could I help contribute to localizing the app to my language?
 
-* Certainly, please visit [this thread](https://github.com/ArcadeRenegade/SidebarDiagnostics/issues/14).
+* Certainly, please visit [this thread](https://github.com/ArcadeRenegade/SidebarDiagnostics/issues/14#issuecomment-188647586).
 * Download the latest Localization.xlsx file that I posted.
 * Change the "Text" column to whatever you think it should be for your language.
 * Upload your new Localization.xlsx file in a new comment.
