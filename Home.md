@@ -18,7 +18,7 @@ Q: Could I help contribute to localizing the app to my language?
 * Download the latest Localization.xlsx file that I posted.
 * Change the "Text" column to whatever you think it should be for your language.
 * Upload your new Localization.xlsx file in a new comment.
-* Please include the translations language (and [culture](https://msdn.microsoft.com/en-us/goglobal/bb896001.aspx) if applicable).
+* Please include your language (and [culture](https://msdn.microsoft.com/en-us/goglobal/bb896001.aspx) if applicable).
 
 Q: Why isn't the sidebar in the correct spot?
 
