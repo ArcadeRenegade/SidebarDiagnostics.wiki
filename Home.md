@@ -23,7 +23,6 @@ Q: Could I help contribute to localizing the app to my language?
 Q: Why isn't the sidebar in the correct spot?
 
 * If you are changing your DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
-* If you are using a 4K or high DPI monitor, enable the "High DPI Support" option in the settings.
 
 Q: How do I pin the app to the taskbar?
 
