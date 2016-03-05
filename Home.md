@@ -22,9 +22,7 @@ Q: Could I help contribute to localizing the app to my language?
 
 Q: How to fix the sidebar freezing when tethering an Android phone?
 
-* It is a Windows drive issue. Visit this link to fix
-* http://forum.xda-developers.com/android/general/fix-usb-tethering-lags-freezes-windows-t3039183
-
+* It is a Windows drive issue. Visit [this link](http://forum.xda-developers.com/android/general/fix-usb-tethering-lags-freezes-windows-t3039183) to fix.
 
 Q: Why isn't the sidebar in the correct spot?
 
