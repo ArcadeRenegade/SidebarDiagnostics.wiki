@@ -20,6 +20,12 @@ Q: Could I help contribute to localizing the app to my language?
 * Upload your new Localization.xlsx file in a new comment.
 * Please include your language (and [culture](https://msdn.microsoft.com/en-us/goglobal/bb896001.aspx) if applicable).
 
+Q: How to fix the sidebar freezing when tethering an Android phone?
+
+* It is a Windows drive issue. Visit this link to fix
+* http://forum.xda-developers.com/android/general/fix-usb-tethering-lags-freezes-windows-t3039183
+
+
 Q: Why isn't the sidebar in the correct spot?
 
 * If you are changing your DPI settings, please [view this page.](https://github.com/ArcadeRenegade/SidebarDiagnostics/wiki/DPI-Settings)
