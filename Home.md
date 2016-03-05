@@ -14,7 +14,7 @@ Q: I am getting a message that my Performance Counter cache is corrupted. How ca
 
 Q: Sidebar freezes when tethering an Android phone.
 
-* It is a Windows drive issue. Visit [this link](http://forum.xda-developers.com/android/general/fix-usb-tethering-lags-freezes-windows-t3039183) to fix.
+* It is a Windows driver issue. Visit [this link](http://forum.xda-developers.com/android/general/fix-usb-tethering-lags-freezes-windows-t3039183) to fix.
 
 Q: Could I help contribute to localizing the app to my language?
 
