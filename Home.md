@@ -18,11 +18,19 @@ Q: Sidebar freezes when tethering an Android phone.
 
 Q: Could I help contribute to localizing the app to my language?
 
-* Certainly, please visit [this thread](https://github.com/ArcadeRenegade/SidebarDiagnostics/issues/14#issuecomment-188647586).
-* Download the latest Localization.xlsx file that I posted.
-* Change the "Text" column to whatever you think it should be for your language.
-* Upload your new Localization.xlsx file in a new comment.
-* Please include your language (and [culture](https://msdn.microsoft.com/en-us/goglobal/bb896001.aspx) if applicable).
+* Please visit the [Sidebar Localization repository](https://github.com/ArcadeRenegade/SidebarLocalization).
+
+1. Clone it using git.
+1. Translate the middle text column.
+1. Add your [culture ID](https://msdn.microsoft.com/en-us/goglobal/bb896001.aspx) in the file name.
+1. Submit pull requests for your changes.
+
+#### OR
+
+1. Download Localization.en.csv.
+1. Translate the middle text column.
+1. Upload it in a comment to [this thread](https://github.com/ArcadeRenegade/SidebarDiagnostics/issues/14).
+1. Mention your culture and [culture ID](https://msdn.microsoft.com/en-us/goglobal/bb896001.aspx) in your comment.
 
 Q: Why isn't the sidebar in the correct spot?
 
