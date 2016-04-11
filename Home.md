@@ -12,6 +12,11 @@ Q: I am getting a message that my Performance Counter cache is corrupted. How ca
     5. Type in this command and press enter: `C:\windows\system32\lodctr /r`
     7. If you receive an error, run this instead: `C:\windows\syswow64\lodctr /r`
 
+Q: I get an error when re-installing the app.
+
+* There may be a .sys file in the directory that has an exclusive lock on it.
+* Please restart your PC and try the install again.
+
 Q: Sidebar freezes when tethering an Android phone.
 
 * It is a Windows driver issue. Visit [this link](http://forum.xda-developers.com/android/general/fix-usb-tethering-lags-freezes-windows-t3039183) to fix.
