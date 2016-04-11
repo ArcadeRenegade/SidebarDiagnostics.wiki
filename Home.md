@@ -14,7 +14,7 @@ Q: I am getting a message that my Performance Counter cache is corrupted. How ca
 
 Q: I get an error when re-installing the app.
 
-* There may be a .sys file in the directory that has an exclusive lock on it.
+* There may be a .sys file in the install directory that has an exclusive lock on it.
 * Please restart your PC and try the install again.
 
 Q: Sidebar freezes when tethering an Android phone.
