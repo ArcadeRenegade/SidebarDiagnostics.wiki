@@ -11,6 +11,8 @@ Q: I am getting a message that my Performance Counter cache is corrupted. How ca
     4. Click "Run as Administrator"
     5. Type in this command and press enter: `C:\windows\system32\lodctr /r`
     7. If you receive an error, run this instead: `C:\windows\syswow64\lodctr /r`
+* If you are still getting the message. Please follow the steps in this article:
+    * https://support.microsoft.com/en-us/kb/2554336
 
 Q: I get an error when re-installing the app.
 
